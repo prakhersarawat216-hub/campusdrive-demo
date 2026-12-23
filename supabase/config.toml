@@ -1,0 +1,7 @@
+project_id = "piyqwdnjebezzqvmimxn"
+
+[functions.health]
+verify_jwt = false
+
+[functions.api]
+verify_jwt = false

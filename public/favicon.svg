@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cdGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#cdGrad)"/>
+  <path d="M18 39c0-4.97 4.03-9 9-9 .6 0 1.18.06 1.75.17C30.08 25.43 34.43 22 39.6 22c6.18 0 11.2 5.02 11.2 11.2 0 .54-.04 1.07-.12 1.59C53.26 35.87 55 38.43 55 41.4 55 45.32 51.82 48.5 47.9 48.5H23.5C20.46 48.5 18 46.04 18 43v-4z" fill="white" fill-opacity="0.95"/>
+  <rect x="30" y="33" width="10" height="8.5" rx="2" fill="#1e3a8a"/>
+  <path d="M32.5 33v-2a2.5 2.5 0 1 1 5 0v2" stroke="#1e3a8a" stroke-width="2" stroke-linecap="round"/>
+</svg>
